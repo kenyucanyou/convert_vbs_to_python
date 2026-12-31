@@ -1,4 +1,4 @@
-### 把 SAP GUI Recorder 生成的 VBS → 可直接执行的 Python 脚本
+### 把 SAP GUI Scripting Recorder 生成的 VBS 转成 可直接执行的 Python 脚本
 
 #### 并且核心规则只有这 4 条：
 
